@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mehfil Event Planners | Wedding Packages</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Lato:wght@300;400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <h1 class="logo">Mehfil Event Planners</h1>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#packages">Packages</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="about">
+        <div class="hero-box">
+          <h2>Your story, beautifully planned</h2>
+          <p>
+            Welcome to Mehfil Event Planners. From your Nikkah to your Walima,
+            we take care of every detail so you can enjoy every moment. Choose a
+            package below to begin.
+          </p>
+        </div>
+      </section>
+
+      <section class="packages" id="packages">
+        <h2>Our Wedding Packages</h2>
+        <p class="sample-note">
+          All package names, prices and text on this page are sample data.
+        </p>
+
+        <div class="card-row">
+          <article class="card">
+            <img
+              src="images/decor.jpg"
+              alt="Nikkah ceremony with soft floral decor"
+            />
+            <div class="card-body">
+              <h3>Nikkah</h3>
+              <p>
+                A graceful and intimate ceremony with elegant decor, seating and
+                fresh flowers.
+              </p>
+              <p class="price">PKR 150,000</p>
+              <button class="book-btn" data-package="Nikkah">
+                Start booking
+              </button>
+            </div>
+          </article>
+
+          <article class="card">
+            <img
+              src="images/mehendi.jpg"
+              alt="Hands decorated with mehndi henna"
+            />
+            <div class="card-body">
+              <h3>Mehndi</h3>
+              <p>
+                A joyful, colourful evening with stage decor, music setup and a
+                henna corner.
+              </p>
+              <p class="price">PKR 250,000</p>
+              <button class="book-btn" data-package="Mehndi">
+                Start booking
+              </button>
+            </div>
+          </article>
+
+          <article class="card">
+            <img
+              src="images/wedding.jpg"
+              alt="Elegant Walima reception table setting"
+            />
+            <div class="card-body">
+              <h3>Walima</h3>
+              <p>
+                A grand reception with full venue styling, lighting, catering
+                coordination and photography.
+              </p>
+              <p class="price">PKR 400,000</p>
+              <button class="book-btn" data-package="Walima">
+                Start booking
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <p id="booking-message" class="booking-message" aria-live="polite"></p>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="contact">
+      <p class="footer-name">Mehfil Event Planners</p>
+      <p>Email: hello@mehfil-sample.com &nbsp;|&nbsp; Phone: 0335-1234567</p>
+      <p>&copy; <span id="year"></span> Mehfil Event Planners.</p>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
