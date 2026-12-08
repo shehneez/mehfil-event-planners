@@ -1,7 +1,6 @@
 # Mehfil Event Planners – Wedding Booking Front End
 
 A responsive landing page for Mehfil Event Planners, a sample wedding and event planning business.
-This is Task 1 of the Ezitech Frontend Development internship project.
 
 ## Sample data notice
 All package names (Nikkah, Mehndi, Walima), prices, contact details and text on this page are **sample data** written by me. No real customers or real business information is used.
@@ -27,7 +26,6 @@ All package names (Nikkah, Mehndi, Walima), prices, contact details and text on 
 ## How to check the responsive layout
 1. Open the page in Chrome and press F12 (DevTools).
 2. Press Ctrl+Shift+M to turn on the device toolbar.
-3. Set the width to 375px to see the phone view, then switch back to desktop width.
 
 ## Technologies
 HTML, CSS (flexbox, media queries), JavaScript, Git and GitHub.
