@@ -1,0 +1,209 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --ivory: #faf6f0;
+  --beige: #eadfd0;
+  --nude: #e8c9bd;
+  --deep-rose: #8f5e55;
+  --dark: #4a3b36;
+}
+
+body {
+  font-family: "Lato", sans-serif;
+  background-color: var(--ivory);
+  color: var(--dark);
+  line-height: 1.6;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Cormorant Garamond", serif;
+  font-weight: 600;
+}
+
+a:focus,
+button:focus {
+  outline: 3px solid var(--deep-rose);
+  outline-offset: 3px;
+}
+
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background-color: var(--beige);
+}
+
+.logo {
+  font-size: 2rem;
+  letter-spacing: 2px;
+  font-style: italic;
+}
+
+.site-header nav a {
+  margin-left: 24px;
+  text-decoration: none;
+  color: var(--dark);
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  letter-spacing: 2px;
+}
+
+.site-header nav a:hover {
+  color: var(--deep-rose);
+}
+
+.hero {
+  background-image: url("images/hero.jpg");
+  background-size: cover;
+  background-position: center;
+  background-color: var(--nude);
+  min-height: 70vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+.hero-box {
+  background-color: rgba(250, 246, 240, 0.9);
+  padding: 40px;
+  max-width: 520px;
+  text-align: center;
+}
+
+.hero-box h2 {
+  font-size: 2.2rem;
+  margin-bottom: 15px;
+}
+
+.packages {
+  padding: 60px 40px;
+  text-align: center;
+}
+
+.packages h2 {
+  font-size: 2.4rem;
+}
+
+.sample-note {
+  font-size: 0.85rem;
+  font-style: italic;
+  margin-top: 5px;
+}
+
+.card-row {
+  display: flex;
+  gap: 30px;
+  max-width: 1100px;
+  margin: 40px auto 0 auto;
+}
+
+.card {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff;
+  border: 1px solid var(--beige);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  background-color: var(--nude);
+  filter: sepia(30%);
+}
+
+.card-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 24px;
+}
+
+.card-body h3 {
+  font-size: 1.8rem;
+  margin-bottom: 8px;
+}
+
+.price {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: var(--deep-rose);
+  margin: 12px 0 18px 0;
+}
+
+.book-btn {
+  margin-top: auto;
+  padding: 12px 20px;
+  background-color: var(--deep-rose);
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.book-btn:hover {
+  background-color: var(--dark);
+}
+
+.booking-message {
+  margin-top: 30px;
+  font-size: 1.1rem;
+  color: var(--deep-rose);
+  font-weight: 700;
+}
+
+.site-footer {
+  background-color: var(--beige);
+  text-align: center;
+  padding: 30px 20px;
+  font-size: 0.9rem;
+}
+
+.footer-name {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 1.5rem;
+  font-style: italic;
+}
+
+@media (max-width: 768px) {
+  .site-header {
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px;
+    text-align: center;
+  }
+
+  .site-header nav a {
+    margin: 0 10px;
+  }
+
+  .hero-box {
+    padding: 25px;
+  }
+
+  .packages {
+    padding: 40px 20px;
+  }
+
+  .card-row {
+    flex-direction: column;
+  }
+}
