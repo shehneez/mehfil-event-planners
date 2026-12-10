@@ -394,3 +394,72 @@ input:focus {
     padding: 20px;
   }
 }
+/* ---------- Booking Confirmed card ---------- */
+.confirmation {
+  display: none;
+  max-width: 600px;
+  margin: 25px auto 0 auto;
+  background-color: var(--ivory);
+  color: var(--dark);
+  border: 2px solid var(--nude);
+  border-radius: 8px;
+  padding: 30px;
+  text-align: center;
+}
+
+.confirmation.show {
+  display: block;
+}
+
+.tick {
+  width: 64px;
+  height: 64px;
+  line-height: 64px;
+  margin: 0 auto 15px auto;
+  border-radius: 50%;
+  background-color: var(--deep-rose);
+  color: #ffffff;
+  font-size: 2rem;
+}
+
+.confirmation h3 {
+  font-size: 2rem;
+}
+
+.confirm-sub {
+  margin-top: 5px;
+}
+
+.confirm-details {
+  margin-top: 20px;
+  text-align: left;
+  border-top: 1px solid var(--nude);
+}
+
+.confirm-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--nude);
+}
+
+.confirm-row span {
+  color: var(--deep-rose);
+}
+
+.confirm-row strong {
+  text-align: right;
+}
+
+.confirm-note {
+  margin-top: 15px;
+  font-size: 0.85rem;
+  font-style: italic;
+}
+
+@media (max-width: 768px) {
+  .confirmation {
+    padding: 20px;
+  }
+}

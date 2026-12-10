@@ -13,6 +13,7 @@
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
+    <!-- HEADER -->
     <header class="site-header">
       <h1 class="logo">Mehfil Event Planners</h1>
       <nav>
@@ -23,6 +24,7 @@
     </header>
 
     <main>
+      <!-- INTRO -->
       <section class="hero" id="about">
         <div class="hero-box">
           <h2>Your story, beautifully planned</h2>
@@ -34,6 +36,7 @@
         </div>
       </section>
 
+      <!-- PACKAGE CARDS -->
       <section class="packages" id="packages">
         <h2>Our Wedding Packages</h2>
         <p class="sample-note">
@@ -43,7 +46,7 @@
         <div class="card-row">
           <article class="card">
             <img
-              src="images/decor.jpg"
+              src="images/nikkah.jpg"
               alt="Nikkah ceremony with soft floral decor"
             />
             <div class="card-body">
@@ -61,7 +64,7 @@
 
           <article class="card">
             <img
-              src="images/mehendi.jpg"
+              src="images/mehndi.jpg"
               alt="Hands decorated with mehndi henna"
             />
             <div class="card-body">
@@ -79,7 +82,7 @@
 
           <article class="card">
             <img
-              src="images/wedding.jpg"
+              src="images/walima.jpg"
               alt="Elegant Walima reception table setting"
             />
             <div class="card-body">
@@ -99,6 +102,7 @@
         <p id="booking-message" class="booking-message" aria-live="polite"></p>
       </section>
 
+      <!-- BOOKING FLOW (Task 2) -->
       <section class="booking" id="booking">
         <h2>Book Your Event</h2>
         <p class="sample-note">
@@ -106,11 +110,13 @@
         </p>
         <p class="step-label" id="step-label">Step 1 of 3: Choose a package</p>
 
+        <!-- Progress bar -->
         <div class="progress" aria-hidden="true">
           <div class="progress-bar" id="progress-bar"></div>
         </div>
 
-        <div class="step-active" id="step1">
+        <!-- STEP 1: package -->
+        <div class="step active" id="step1">
           <h3>Step 1: Choose a package</h3>
           <label class="option"
             ><input type="radio" name="package" value="Nikkah" /> Nikkah - PKR
@@ -130,6 +136,7 @@
           </div>
         </div>
 
+        <!-- STEP 2: date and time slot -->
         <div class="step" id="step2">
           <h3>Step 2: Choose a date and time</h3>
           <label for="event-date">Event date</label>
@@ -140,7 +147,7 @@
           </p>
           <p class="hint" id="date-note"></p>
 
-          <p class="slot-title">Time slots (choose a date):</p>
+          <p class="slot-title">Time slots (choose a date first):</p>
           <div class="slot-row">
             <button
               type="button"
@@ -175,6 +182,7 @@
           </div>
         </div>
 
+        <!-- STEP 3: customer details -->
         <div class="step" id="step3">
           <h3>Step 3: Your details</h3>
 
@@ -201,18 +209,62 @@
           <div class="button-row">
             <button type="button" class="back-btn" id="step3-back">Back</button>
             <button type="button" class="next-btn" id="step3-next">
-              Continue
+              Confirm booking
             </button>
           </div>
-          <p class="success" id="final-message"></p>
+        </div>
+
+        <!-- BOOKING CONFIRMED (shown below the form after a valid booking) -->
+        <div class="confirmation" id="confirmation">
+          <div class="tick">&#10003;</div>
+          <h3>Booking Confirmed!</h3>
+          <p class="confirm-sub">
+            Thank you, <span id="confirm-name"></span>. Your event has been
+            booked.
+          </p>
+
+          <div class="confirm-details">
+            <div class="confirm-row">
+              <span>Booking ID</span><strong id="confirm-id"></strong>
+            </div>
+            <div class="confirm-row">
+              <span>Package</span><strong id="confirm-package"></strong>
+            </div>
+            <div class="confirm-row">
+              <span>Date</span><strong id="confirm-date"></strong>
+            </div>
+            <div class="confirm-row">
+              <span>Time slot</span><strong id="confirm-slot"></strong>
+            </div>
+            <div class="confirm-row">
+              <span>Guests</span><strong id="confirm-guests"></strong>
+            </div>
+            <div class="confirm-row">
+              <span>Phone</span><strong id="confirm-phone"></strong>
+            </div>
+            <div class="confirm-row">
+              <span>Email</span><strong id="confirm-email"></strong>
+            </div>
+          </div>
+
+          <p class="confirm-note">
+            This is a sample booking. No real booking has been made.
+          </p>
         </div>
       </section>
     </main>
 
+    <!-- FOOTER -->
     <footer class="site-footer" id="contact">
       <p class="footer-name">Mehfil Event Planners</p>
-      <p>Email: hello@mehfil-sample.com &nbsp;|&nbsp; Phone: 0335-1234567</p>
-      <p>&copy; <span id="year"></span> Mehfil Event Planners.</p>
+      <p>
+        Email: hello@mehfil-sample.com &nbsp;|&nbsp; Phone: 0300-0000000 (sample
+        contact details)
+      </p>
+      <p>
+        &copy; <span id="year"></span> Mehfil Event Planners. Sample project
+        built for the Ezitech internship.
+      </p>
     </footer>
 
     <script src="app.js"></script>
