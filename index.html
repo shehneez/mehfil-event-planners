@@ -98,6 +98,115 @@
 
         <p id="booking-message" class="booking-message" aria-live="polite"></p>
       </section>
+
+      <section class="booking" id="booking">
+        <h2>Book Your Event</h2>
+        <p class="sample-note">
+          This is a sample booking form. No real bookings are made.
+        </p>
+        <p class="step-label" id="step-label">Step 1 of 3: Choose a package</p>
+
+        <div class="progress" aria-hidden="true">
+          <div class="progress-bar" id="progress-bar"></div>
+        </div>
+
+        <div class="step-active" id="step1">
+          <h3>Step 1: Choose a package</h3>
+          <label class="option"
+            ><input type="radio" name="package" value="Nikkah" /> Nikkah - PKR
+            150,000</label
+          >
+          <label class="option"
+            ><input type="radio" name="package" value="Mehndi" /> Mehndi - PKR
+            250,000</label
+          >
+          <label class="option"
+            ><input type="radio" name="package" value="Walima" /> Walima - PKR
+            400,000</label
+          >
+          <p class="error" id="package-error"></p>
+          <div class="button-row">
+            <button type="button" class="next-btn" id="step1-next">Next</button>
+          </div>
+        </div>
+
+        <div class="step" id="step2">
+          <h3>Step 2: Choose a date and time</h3>
+          <label for="event-date">Event date</label>
+          <input type="date" id="event-date" />
+          <p class="hint">
+            Sample data: 25 Dec 2026 is fully booked. Some slots are taken on 20
+            Dec and 27 Dec 2026.
+          </p>
+          <p class="hint" id="date-note"></p>
+
+          <p class="slot-title">Time slots (choose a date):</p>
+          <div class="slot-row">
+            <button
+              type="button"
+              class="slot-btn"
+              data-slot="10:00 AM"
+              disabled
+            >
+              10:00 AM
+            </button>
+            <button
+              type="button"
+              class="slot-btn"
+              data-slot="02:00 PM"
+              disabled
+            >
+              02:00 PM
+            </button>
+            <button
+              type="button"
+              class="slot-btn"
+              data-slot="06:00 PM"
+              disabled
+            >
+              06:00 PM
+            </button>
+          </div>
+          <p class="error" id="slot-error"></p>
+
+          <div class="button-row">
+            <button type="button" class="back-btn" id="step2-back">Back</button>
+            <button type="button" class="next-btn" id="step2-next">Next</button>
+          </div>
+        </div>
+
+        <div class="step" id="step3">
+          <h3>Step 3: Your details</h3>
+
+          <label for="name">Full name</label>
+          <input type="text" id="name" placeholder="e.g. Ayesha Khan" />
+          <p class="error" id="name-error"></p>
+
+          <label for="phone">Phone number</label>
+          <input type="tel" id="phone" placeholder="e.g. 03001234567" />
+          <p class="error" id="phone-error"></p>
+
+          <label for="email">Email</label>
+          <input
+            type="email"
+            id="email"
+            placeholder="e.g. ayesha@example.com"
+          />
+          <p class="error" id="email-error"></p>
+
+          <label for="guests">Number of guests</label>
+          <input type="number" id="guests" placeholder="10 to 1000" />
+          <p class="error" id="guests-error"></p>
+
+          <div class="button-row">
+            <button type="button" class="back-btn" id="step3-back">Back</button>
+            <button type="button" class="next-btn" id="step3-next">
+              Continue
+            </button>
+          </div>
+          <p class="success" id="final-message"></p>
+        </div>
+      </section>
     </main>
 
     <footer class="site-footer" id="contact">
